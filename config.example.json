@@ -1,0 +1,22 @@
+{
+  "timezone": "America/Los_Angeles",
+  "locationName": "Home",
+  "temperatureUnit": "fahrenheit",
+  "latitude": 37.77,
+  "longitude": -122.42,
+  "calendars": [
+    {
+      "name": "Google Calendar",
+      "url": "https://calendar.google.com/calendar/ical/REPLACE/private-REPLACE/basic.ics"
+    }
+  ],
+  "icalUrls": [],
+  "photoDirectory": "/home/zachen/Pictures/planner",
+  "showPhotos": true,
+  "maxEvents": 8,
+  "eventsRefreshSeconds": 300,
+  "weatherRefreshSeconds": 900,
+  "photoRotationSeconds": 45,
+  "grocerySheetUrl": "",
+  "groceryRefreshSeconds": 300
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1"
+    />
+    <title>Z&amp;Y Planner</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <header class="hero">
+        <div class="clock-block">
+          <div id="time" class="time">--:--</div>
+          <div id="date" class="date">—</div>
+        </div>
+        <div class="hero-side">
+          <button
+            type="button"
+            id="refresh-btn"
+            class="refresh-btn"
+            aria-label="Refresh calendar, weather, groceries, and photos"
+          >
+            <span class="refresh-icon" aria-hidden="true">↻</span>
+            <span class="refresh-label">Refresh</span>
+          </button>
+          <div id="weather" class="weather" aria-live="polite">Loading weather…</div>
+        </div>
+      </header>
+
+      <main id="grid" class="grid">
+        <section class="panel agenda" aria-labelledby="agenda-title">
+          <h2 id="agenda-title">Upcoming</h2>
+          <ul id="events" class="events"></ul>
+        </section>
+        <section
+          id="photos-panel"
+          class="panel photos"
+          aria-labelledby="photos-title"
+        >
+          <h2 id="photos-title">Photos</h2>
+          <figure class="photo-frame">
+            <img id="photo" alt="" decoding="async" loading="lazy" />
+            <figcaption id="photo-empty">Add images to your photo folder in config.json</figcaption>
+          </figure>
+        </section>
+        <section
+          id="groceries-panel"
+          class="panel groceries hidden"
+          aria-labelledby="groceries-title"
+        >
+          <h2 id="groceries-title">Groceries</h2>
+          <ul id="groceries" class="grocery-list"></ul>
+          <p id="groceries-empty" class="grocery-msg" hidden>No items in the sheet yet</p>
+          <p id="groceries-error" class="grocery-msg grocery-error" hidden></p>
+        </section>
+      </main>
+    </div>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
